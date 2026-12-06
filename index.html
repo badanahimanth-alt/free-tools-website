@@ -33,6 +33,12 @@ small{color:#64748b}footer{text-align:center;padding:28px;color:#64748b}
 <section class="card"><h2>Password Generator</h2><input id="passLength" type="number" min="8" max="32" value="14" placeholder="Length (8–32)"><button onclick="passCalc()">Generate Password</button><div class="result" id="passOut"></div></section>
 <section class="card"><h2>Image Compressor</h2><input id="imageFile" type="file" accept="image/*"><button onclick="imageCalc()">Compress Image</button><div class="result" id="imageOut">Choose an image to compress in your browser.</div></section>
 </div></main><footer>FreeTools Hub · Free online tools</footer>
+
+<nav>
+  <a href="about.html">About Us</a> |
+  <a href="privacy-policy.html">Privacy Policy</a> |
+  <a href="contact.html">Contact Us</a>
+</nav>
 <script>
 const el=id=>document.getElementById(id), show=(id,msg)=>el(id).textContent=msg;
 function ageCalc(){if(!el('dob').value)return show('ageOut','Please choose your date of birth.');let d=new Date(el('dob').value),n=new Date();if(d>n)return show('ageOut','Date cannot be in the future.');let y=n.getFullYear()-d.getFullYear(),m=n.getMonth()-d.getMonth(),day=n.getDate()-d.getDate();if(day<0)m--;if(m<0){y--;m+=12}show('ageOut',`${y} years, ${m} months`)}
